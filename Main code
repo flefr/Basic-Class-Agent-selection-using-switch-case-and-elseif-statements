@@ -1,0 +1,112 @@
+/*
+switch case statement
+if else statement
+
+Select a role
+C = Controlller
+D = Duelist
+I = Inititator
+S = Sentinel
+
+Select an agent:
+R = Reyna (Duelist)
+N = Neon (Duelist)
+S = Sage (Sentinel)
+V = Veto (Sentinel)
+T = Tejo (Inititator)
+G = Gekko (inititator)
+C = Clove (Controller)
+O = Omen (Controller)
+
+
+output: You selected [Agent] as your [role] to this game. 
+
+*/
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    char r, a; // r = role, a = agent
+
+    cout << "Select a role" << endl;
+    cout << "C = Controller" << endl;
+    cout << "D = Duelist" << endl;
+    cout << "I = Initiator" << endl;
+    cout << "S = Sentinel" << endl;
+    cout << "Enter your role: ";
+    cin >> r;
+
+    // Role selection
+    switch (r) {
+        case 'C':
+        case 'c':
+            cout << "\nController Agents:\n";
+            cout << "C = Clove\n";
+            cout << "O = Omen\n";
+            cout << "Select an agent: ";
+            cin >> a;
+
+            if (a == 'C' || a == 'c')
+                cout << "You selected Clove as your Controller to this game." << endl;
+            else if (a == 'O' || a == 'o')
+                cout << "You selected Omen as your Controller to this game." << endl;
+            else
+                cout << "Invalid agent for Controller." << endl;
+            break;
+
+        case 'D':
+        case 'd':
+            cout << "\nDuelist Agents:\n";
+            cout << "R = Reyna\n";
+            cout << "N = Neon\n";
+            cout << "Select an agent: ";
+            cin >> a;
+
+            if (a == 'R' || a == 'r')
+                cout << "You selected Reyna as your Duelist to this game." << endl;
+            else if (a == 'N' || a == 'n')
+                cout << "You selected Neon as your Duelist to this game." << endl;
+            else
+                cout << "Invalid agent for Duelist." << endl;
+            break;
+
+        case 'I':
+        case 'i':
+            cout << "\nInitiator Agents:\n";
+            cout << "T = Tejo\n";
+            cout << "G = Gekko\n";
+            cout << "Select an agent: ";
+            cin >> a;
+
+            if (a == 'T' || a == 't')
+                cout << "You selected Tejo as your Initiator to this game." << endl;
+            else if (a == 'G' || a == 'g')
+                cout << "You selected Gekko as your Initiator to this game." << endl;
+            else
+                cout << "Invalid agent for Initiator." << endl;
+            break;
+
+        case 'S':
+        case 's':
+            cout << "\nSentinel Agents:\n";
+            cout << "S = Sage\n";
+            cout << "V = Veto\n";
+            cout << "Select an agent: ";
+            cin >> a;
+
+            if (a == 'S' || a == 's')
+                cout << "You selected Sage as your Sentinel to this game." << endl;
+            else if (a == 'V' || a == 'v')
+                cout << "You selected Veto as your Sentinel to this game." << endl;
+            else
+                cout << "Invalid agent for Sentinel." << endl;
+            break;
+
+        default:
+            cout << "Invalid role selected." << endl;
+    }
+
+    return 0;
+}
